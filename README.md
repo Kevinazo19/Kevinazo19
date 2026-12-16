@@ -8,6 +8,7 @@
   <img src="https://techstack-generator-tsg.vercel.app/js-icon.svg" alt="JavaScript" width="65" height="65" />
   <img src="https://techstack-generator-tsg.vercel.app/ts-icon.svg" alt="TypeScript" width="65" height="65" />
   <img src="https://techstack-generator-tsg.vercel.app/python-icon.svg" alt="Python" width="65" height="65" />
+  <img src="https://techstack-generator-tsg.vercel.app/java-icon.svg" alt="Java" width="65" height="65" />
   <img src="https://techstack-generator-tsg.vercel.app/react-icon.svg" alt="React" width="65" height="65" />
   <img src="https://techstack-generator-tsg.vercel.app/kubernetes-icon.svg" alt="Kubernetes" width="65" height="65" />
   <img src="https://techstack-generator-tsg.vercel.app/docker-icon.svg" alt="Docker" width="65" height="65" />
