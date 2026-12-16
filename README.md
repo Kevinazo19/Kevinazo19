@@ -47,10 +47,6 @@
 ![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-0078D7?style=for-the-badge)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
 
-## 📌 Featured Projects
-
-- **[FertiControl](https://github.com/Kevinazo19/FertiControl)** — Mobile app built with React Native (Expo) for fertility calendar tracking, contraceptive method guidance, STI prevention, and community support.
-- **[RefugioDeAnimales](https://github.com/Kevinazo19/RefugioDeAnimales)** — Web application built with Laravel and Tailwind CSS for managing an animal shelter.
 
 ## 📫 Connect
 
