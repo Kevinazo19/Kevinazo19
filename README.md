@@ -51,3 +51,4 @@
 ## 📫 Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-Kevinazo19-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kevinazo19)
+[![Gmail](https://img.shields.io/badge/Gmail-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu-correo@gmail.com)
