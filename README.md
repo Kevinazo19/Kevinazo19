@@ -7,12 +7,13 @@
  <div align="center">
   <img src="https://techstack-generator-tsg.vercel.app/js-icon.svg" alt="JavaScript" width="65" height="65" />
   <img src="https://techstack-generator-tsg.vercel.app/ts-icon.svg" alt="TypeScript" width="65" height="65" />
-  <img src="https://techstack-generator-tsg.vercel.app/react-icon.svg" alt="React" width="65" height="65" />
   <img src="https://techstack-generator-tsg.vercel.app/python-icon.svg" alt="Python" width="65" height="65" />
-  <img src="https://techstack-generator-tsg.vercel.app/github-icon.svg" alt="GitHub" width="65" height="65" />
+  <img src="https://techstack-generator-tsg.vercel.app/react-icon.svg" alt="React" width="65" height="65" />
   <img src="https://techstack-generator-tsg.vercel.app/kubernetes-icon.svg" alt="Kubernetes" width="65" height="65" />
   <img src="https://techstack-generator-tsg.vercel.app/docker-icon.svg" alt="Docker" width="65" height="65" />
+  <img src="https://techstack-generator-tsg.vercel.app/github-icon.svg" alt="GitHub" width="65" height="65" />
   <img src="https://techstack-generator-tsg.vercel.app/aws-icon.svg" alt="AWS" width="65" height="65" />
+  <img src="https://techstack-generator-tsg.vercel.app/gcp-icon.svg" alt="Google Cloud" width="65" height="65" />
 </div>
 
 ## 🚀💻 Technologies & Tools
